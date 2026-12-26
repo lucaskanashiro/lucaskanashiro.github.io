@@ -3,7 +3,7 @@ languageCode = "pt-BR"
 title = "Lucas Kanashiro · Consultoria e treinamento em Debian e Ubuntu"
 
 [params]
-  email = ""
+  email = "kanashiro.duarte@gmail.com"
   description = "Consultoria e treinamento em Debian e Ubuntu: diagnóstico, empacotamento Debian para equipes e consultoria de ciclo de vida e LTS, com quem constrói a distribuição."
 
 disableKinds = ["taxonomy", "term"]
