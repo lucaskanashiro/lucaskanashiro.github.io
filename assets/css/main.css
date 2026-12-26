@@ -1,0 +1,48 @@
+:root{
+  --bg:#0D1117; --surface:#161B22; --border:#21262D;
+  --green:#3FB950; --green-light:#56D364;
+  --text:#F0F6FC; --muted:#8B949E;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.65;font-size:17px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(13,17,23,.92);backdrop-filter:blur(6px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.logo{font-weight:700;color:var(--text);text-decoration:none}
+.logo .prompt{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#04140a;font-weight:700;
+  padding:12px 22px;border-radius:8px;text-decoration:none}
+.btn:hover{background:var(--green-light)}
+.btn.small{padding:8px 16px;font-size:15px}
+section{padding:64px 0}
+.kicker{color:var(--green);font-size:15px;margin:0 0 16px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin:0 0 24px;letter-spacing:-.02em}
+h2{font-size:clamp(24px,4vw,34px);margin:0 0 20px;letter-spacing:-.01em}
+h3{font-size:21px;margin:0 0 10px}
+p{color:#C9D1D9;margin:0 0 18px}
+.lead{font-size:20px}
+.badges{list-style:none;padding:0;margin:32px 0;display:flex;flex-wrap:wrap;gap:10px}
+.badges li{border:1px solid var(--border);background:var(--surface);border-radius:999px;
+  padding:8px 16px;font-size:15px}
+.badges li::before{content:"> ";color:var(--green);font-family:ui-monospace,Menlo,Consolas,monospace}
+.cards{display:grid;gap:20px}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px}
+.card .num{color:var(--green);font-size:14px;margin:0 0 12px}
+.card ul{padding-left:20px;margin:16px 0;color:#C9D1D9}
+.card li{margin-bottom:8px}
+.price{border-top:1px solid var(--border);padding-top:16px;margin:0;color:var(--text)}
+.price strong{color:var(--green-light)}
+.note{border-left:3px solid var(--green);padding:4px 0 4px 20px;margin-top:32px}
+ol.steps{padding-left:24px;color:#C9D1D9}
+ol.steps li{margin-bottom:16px}
+ol.steps strong{color:var(--text)}
+details{border-bottom:1px solid var(--border);padding:18px 0}
+summary{cursor:pointer;font-weight:700;color:var(--text)}
+details p{margin:12px 0 0}
+.contact{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:36px}
+footer{border-top:1px solid var(--border);padding:36px 0;color:var(--muted);font-size:14px}

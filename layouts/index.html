@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Site.Params.description }}">
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo mono" href="#"><span class="prompt">&gt;_</span> lucas kanashiro</a>
+    <a class="btn small" href="#contato">Solicitar conversa</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="kicker mono">// consultoria e treinamento em Debian e Ubuntu</p>
+    <h1>Debian e Ubuntu sob controle, com quem constrói a distribuição.</h1>
+    <p class="lead">Ajudo empresas e instituições a treinar equipes em empacotamento Debian, planejar o ciclo de vida dos seus sistemas e manter pacotes e atualizações sob controle, sem surpresa. Remoto, para todo o Brasil.</p>
+    <ul class="badges">
+      <li>Desenvolvedor Debian desde 2016</li>
+      <li>Ubuntu Core Developer desde 2020 · ex-Canonical</li>
+      <li>Colaborador do Debian LTS pela Freexian</li>
+      <li>Mestre em ciência da computação pelo IME/USP</li>
+      <li>Engenheiro de software pela UnB</li>
+    </ul>
+    <a class="btn" href="#contato">Solicitar uma conversa</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O problema que eu resolvo</h2>
+    <p>Sua empresa roda Debian ou Ubuntu em produção, distribui software interno copiando arquivo para servidor, adia atualização por medo de quebrar tudo e não sabe ao certo até quando cada sistema recebe correção de segurança. Isso funciona, até o dia em que não funciona: fim de suporte, auditoria, incidente ou uma atualização que vira semana de retrabalho.</p>
+    <p>Previsibilidade em sistema operacional não é sorte. É processo: ciclo de vida conhecido, pacotes bem construídos, repositório assinado e uma equipe que entende o que está fazendo. É isso que eu implanto e ensino.</p>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <h2>Serviços</h2>
+    <div class="cards">
+      <article class="card">
+        <p class="num mono">01</p>
+        <h3>Diagnóstico Debian/Ubuntu</h3>
+        <p>Avaliação fechada para saber onde sua empresa está antes de contratar um projeto maior.</p>
+        <ul>
+          <li>2 semanas, remoto</li>
+          <li>Mapa de versões e fim de suporte</li>
+          <li>Riscos de segurança e ciclo de vida</li>
+          <li>Plano de ação priorizado de 90 dias</li>
+        </ul>
+        <p class="price">Investimento: <strong>a partir de R$ 7.500</strong>, valor fechado.</p>
+      </article>
+      <article class="card">
+        <p class="num mono">02</p>
+        <h3>Treinamento de empacotamento Debian para equipes</h3>
+        <p>Sua equipe aprendendo a construir, assinar e distribuir pacotes .deb do jeito certo, com quem mantém pacotes no Debian de verdade.</p>
+        <ul>
+          <li>Turma fechada, até 12 pessoas, 16 horas</li>
+          <li>Anatomia do .deb, debhelper e dependências</li>
+          <li>Repositório interno assinado e pipeline de publicação</li>
+          <li>Laboratórios práticos, material e certificado</li>
+        </ul>
+        <p class="price">Investimento: <strong>a partir de R$ 18.000</strong> por turma.</p>
+      </article>
+      <article class="card">
+        <p class="num mono">03</p>
+        <h3>Consultoria de ciclo de vida e LTS</h3>
+        <p>Plano e execução acompanhada para atualizar, migrar e manter seus sistemas com segurança por anos.</p>
+        <ul>
+          <li>Atualização de versão e migração entre distribuições</li>
+          <li>Estratégia LTS e processo de patching</li>
+          <li>Hardening e revisão de decisões técnicas</li>
+          <li>Retainer mensal de especialista, sem plantão</li>
+        </ul>
+        <p class="price">Projetos <strong>a partir de R$ 15.000</strong> · retainer <strong>a partir de R$ 3.000/mês</strong>.</p>
+      </article>
+    </div>
+    <p class="note">Não trabalho com suporte a usuário final, desktop doméstico nem plantão 24×7. Meu trabalho é orientar, treinar e revisar; quem opera é a sua equipe. É assim que o conhecimento fica na empresa.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Quem sou eu</h2>
+    <p>Sou Lucas Kanashiro, engenheiro de software formado pela UnB e mestre em ciência da computação pelo IME/USP. Sou desenvolvedor Debian desde 2016, sou Ubuntu Core Developer desde 2020, trabalhei na Canonical com pacotes de servidor e hoje colaboro com o Debian LTS pela Freexian, mantendo versões estáveis seguras por anos.</p>
+    <p>Também construí a comunidade Debian de Brasília, palestro em eventos como DebConf e MiniDebConf e já ministrei curso de empacotamento Debian. Quando sua empresa me contrata, não contrata alguém que leu sobre a distribuição. Contrata alguém que a constrói.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><strong>Conversa.</strong> Você conta o cenário em uma chamada curta. Se eu não for a pessoa certa, digo na hora e indico o caminho.</li>
+      <li><strong>Proposta fechada.</strong> Escopo, prazo e valor definidos antes de começar. Sem hora aberta, sem surpresa na fatura.</li>
+      <li><strong>Execução acompanhada.</strong> Trabalho junto com a sua equipe, documentando decisões para o conhecimento ficar na empresa.</li>
+      <li><strong>Entrega e próximos passos.</strong> Relatório ou material final, com recomendações claras do que fazer depois.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Você atende presencialmente?</summary>
+      <p>O padrão é remoto, para todo o Brasil. Treinamento presencial é possível conforme a cidade e o escopo, com custos de deslocamento à parte.</p></details>
+    <details><summary>Minha empresa é pequena. Faz sentido?</summary>
+      <p>Se você roda Debian ou Ubuntu em produção ou distribui software para clientes, sim. O diagnóstico existe justamente para dimensionar o problema antes de qualquer projeto maior.</p></details>
+    <details><summary>Você substitui nossa equipe de infraestrutura?</summary>
+      <p>Não. Eu treino, oriento e reviso. Quem opera é a sua equipe, e é assim que a empresa ganha autonomia em vez de dependência.</p></details>
+    <details><summary>Atende órgão público e universidade?</summary>
+      <p>Sim, com proposta formal e documentação para o processo de contratação da instituição.</p></details>
+    <details><summary>Qual é a sua disponibilidade?</summary>
+      <p>Trabalho com poucos clientes por vez: um projeto, uma turma por trimestre e um número limitado de acompanhamentos mensais. Se a agenda estiver cheia, digo a próxima janela com honestidade.</p></details>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Vamos conversar sobre o seu cenário?</h2>
+      <p>Conte em poucas linhas: quantos sistemas Debian/Ubuntu vocês rodam, o que mais preocupa hoje e o que seria um bom resultado. Respondo pessoalmente.</p>
+      {{ with .Site.Params.email }}
+      <p><a class="btn" href="mailto:{{ . }}">Enviar e-mail</a></p>
+      <p class="mono">{{ . }}</p>
+      {{ else }}
+      <p><a class="btn" href="mailto:">Enviar e-mail</a></p>
+      <p class="mono">[seu e-mail profissional]</p>
+      {{ end }}
+      <p>Brasília, DF · atendimento remoto para todo o Brasil</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Lucas Kanashiro · Consultoria e treinamento em Debian e Ubuntu. Debian e Ubuntu são marcas de seus respectivos projetos. Esta página não é afiliada ao Projeto Debian nem à Canonical.</p>
+  </div>
+</footer>
+</body>
+</html>
